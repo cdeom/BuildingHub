@@ -1,0 +1,99 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+.eggs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+.envrc
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Build outputs
+/frontend/dist/
+/frontend/.angular/
+/backend/__pycache__/
+*.pyc
+
+# Test coverage
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+.tox/
+.nox/
+
+# Docker
+docker-compose.override.yml
+
+# Secrets & Credentials
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+credentials/
+.secrets
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/postgres/
+data/influxdb/
+data/redis/
+data/minio/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Claude Code agent folder (may contain tokens)
+.claude/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Uploaded files (dev)
+uploads/
+media/
+
+# ML Models (large files)
+models/*.pt
+models/*.onnx
+models/*.bin
+!models/.gitkeep
+
+# Backup files
+*.bak
+*.backup
